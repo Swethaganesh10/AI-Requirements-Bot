@@ -1,0 +1,33 @@
+word_table_header_keywords: ["BR. No.", "Description", "Requirement"]
+
+forward_fill_columns_in_word:
+  - "BR. No."
+  - "BR No"
+  - "BR No."
+  - "BR.No."
+
+concat_separator: "\n\n"
+
+excel_columns:
+  - name: "BR / FR #"
+    from: ["BR. No.", "BR No", "BR No.", "BR.No.", "BR.  No."]
+    type: "text"
+    required: true
+
+  - name: "Test Set / Description"
+    from: "Requirement"
+    type: "text"
+
+  - name: "Requirement"
+    from: "Description"
+    type: "text"
+
+  - name: "Notes"
+    from: "Notes"
+    type: "text"
+    default: ""
+
+  - name: "Testing Status"
+    from: "Status"
+    type: "text"
+    default: "Not Started"

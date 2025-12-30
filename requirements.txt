@@ -1,0 +1,7 @@
+streamlit
+pyyaml
+openpyxl
+python-docx
+pillow
+pywin32
+olefile
